@@ -1,4 +1,6 @@
-Hello! Let's dive into some essential terms and practices in version control:
+Hello! Let's dive into some essential terms and practices in version control.
+
+## Terms/Rules
 
 > 1. **Feature:** A new functionality or enhancement introduced to the application.
 
